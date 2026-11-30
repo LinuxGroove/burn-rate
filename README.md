@@ -86,5 +86,5 @@ exported game. Pushing to `main` builds the snap and publishes it to the
 `edge` channel; a GitHub release publishes to `candidate`. The **Windows and
 macOS** workflow exports both from Linux and attaches the zips to releases.
 
-Code is MIT (see `LICENSE`); assets and other credits are in
-[CREDITS.md](CREDITS.md).
+Code is free software under the GNU General Public License, version 3 or later (see `LICENSE`); assets and other
+credits are in [CREDITS.md](CREDITS.md). Commits made before 2026-11-30 were published under the MIT license, and copies of them stay under it.

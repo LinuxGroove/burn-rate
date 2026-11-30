@@ -489,7 +489,7 @@ Kestrel Lift and Halberd Security are made up.
 Nobody was harmed in the testing of these prototypes.
 
 Copyright (c) 2026 The LinuxGroove team
-Burn Rate is free software under the MIT license.[/center]"""
+Burn Rate is free software under the GNU General Public License, version 3 or later.[/center]"""
 
 
 ## The dark wash behind the menus: heavier on the right, under the menu,

@@ -2,6 +2,10 @@
 
 Made by Drew, Kaden, and Ken VanDine, the LinuxGroove team.
 
+## License
+
+The game's own code is free software under the GNU General Public License, version 3 or later (see `LICENSE`). Everything below keeps its own license, listed here and beside the files. Commits made before 2026-11-30 were published under the MIT license, and copies of them stay under it.
+
 ## Art
 
 - The tower's offices, labs and server halls, the robots and drones, and
@@ -42,4 +46,4 @@ Made for Burn Rate, all CC0 like the rest:
 - [Godot Engine](https://godotengine.org), MIT.
 - [Nakama Godot client](https://github.com/heroiclabs/nakama-godot),
   Apache-2.0, vendored in `addons/com.heroiclabs.nakama` (see `VENDORED.md`).
-- The shared LinuxGroove add-on in `addons/linuxgroove`, MIT.
+- The shared LinuxGroove add-on in `addons/linuxgroove`, under the same license as the game (GPL-3.0-or-later).
